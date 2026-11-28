@@ -3,4 +3,4 @@ A centralized journal documenting bugs, root-cause analyses, and solutions I enc
 
 ## Index of Log Entries
 * **WSL & Environment**
-  * [WSL2 Installation & Error 0x80070003](./wsl/wsl-0x80070003.md) - Resolving missing kernel feature flags.
+  * [WSL2 Installation & Error 0x80070003](wsl/WSL Error.md) - Resolving missing kernel feature flags.
