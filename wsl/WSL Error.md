@@ -15,7 +15,7 @@ Linux commands came up in my cloud and DevOps studies, so I needed a working Lin
 ## Caution‼️ before you copy anything
 
 Some commands below are destructive. For example, `wsl --unregister Ubuntu` permanently deletes that distro and everything stored in it, and `winget uninstall --remove-data` removes WSL's data. I ran them on a fresh install with nothing to lose. Do not run them if you have files inside WSL that you need. Commands that use `dism` and `bcdedit` need an elevated (Administrator) terminal.
-Also, Some commands (such as `netsh int ip reset all` and `bcdedit /set hypervisorlaunchtype auto`) may require a Windows reboot to take full effect, and restarting can also clear locked WSL/installer states between steps.
+Also, some commands (such as `netsh int ip reset all` and `bcdedit /set hypervisorlaunchtype auto`) may require a Windows reboot to take full effect, and restarting can also clear locked WSL/installer states between steps.
 
 ## Timeline of what happened
 
@@ -151,6 +151,6 @@ wsl --update
 
 The commands that got WSL working came from a comment on Stack Overflow by [Isabelle Martz](https://stackoverflow.com/users/isabelle-martz?tab=profile), posted under an answer to the question "Why am I getting catastrophic failure when installing WSL on Windows 10?" : [link to the comment](https://stackoverflow.com/questions/79157482/why-am-i-getting-catastrophic-failure-when-installing-wsl-on-windows-10#comment140539903_79268406)
 
-The post was not about my exact problem, but the commenter's suggestion is what worked for me: run wsl --update --web-download first, then wsl --update. 
+The post was not about my exact problem, but the commenter's suggestion is what worked for me: run `wsl --update --web-download` first, then `wsl --update`. 
 
 Thank you to the community members who take the time to answer these questions.
